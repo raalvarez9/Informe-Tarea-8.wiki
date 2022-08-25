@@ -35,9 +35,9 @@ Analizar los diferentes tipos de circuitos RC y RL para lograr una correcta impl
 
 
 ## 5. CONCLUSIONES:
-
+* Tenemos que el circuito RL de adelanto es un circuito de desplazamiento de fase en el cual el voltaje de salida aparece adelantado con respecto al voltaje de entrada en una cantidad especificada.
+* La impedancia de un circuito es el conjunto de componentes que se resisten al paso de la corriente, además, la impedancia en un circuito alterno representa el valor de la resistencia en la ley de ohm aplicada a la corriente con fuente alterna.
 
 ## 6. BIBLIOGRAFÍA
-Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
-
-https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view?pli=
+* Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación.
+* https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view?pli=
