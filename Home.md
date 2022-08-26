@@ -468,8 +468,6 @@ R=789*cos(45°)=557.91 Ω
 
 Xc=789*sen(45°)=557.91 kΩ
 
-SECCIÓN 15–4 Análisis de circuitos RC en serie
-
 28. Calcule la corriente total en cada circuito de la figura 15-85 y exprésela en forma polar.
 
 ![image](https://user-images.githubusercontent.com/105696051/186812354-54db8963-21d6-40c0-a314-6d8a14415d8b.png)
