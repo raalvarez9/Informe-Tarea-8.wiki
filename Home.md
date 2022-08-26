@@ -2,7 +2,7 @@
 
 ## 1. OBJETIVOS:
 ### 1.1 Objetivo General:
-Analizar los diferentes tipos de circuitos RC y RL para lograr una correcta implementación dentro del mundo de los circuitos, todo esto mediante la utilización del libro de Floyd "Principios de Circuitos Eléctricos"
+* Analizar los diferentes tipos de circuitos RC y RL para lograr una correcta implementación dentro del mundo de los circuitos, todo esto mediante la utilización del libro de Floyd "Principios de Circuitos Eléctricos"
 ### 1.2 Objetivo Específico:
 * Resumir los capítulos quince y dieciséis del libro de Floyd "Principios de Circuitos Eléctricos", para que, de esta forma se pueda comprender de una mejor manera los temas descritos.
 * Aplicar los conocimientos adquiridos de circuitos RC y circuitos RL para la resolución de los ejercicios propuestos por el libro de Floyd.
