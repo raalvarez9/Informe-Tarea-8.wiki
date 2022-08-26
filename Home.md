@@ -959,6 +959,272 @@ Vsal = (Xc/√(Rth)^2+(Xc)^2) Vth
 
 0V
 
+### 3.2 Capitulo 16
+
+2. Se aplica un voltaje sinusoidal de 15 kHz a un circuito RL en serie. ¿Cuál es la frecuencia de I, VR y VL?
+Respuesta
+
+15kHz
+
+4. Exprese la impedancia total de cada circuito de la figura 16-54 tanto en forma polar como rectangular.
+
+![image](https://user-images.githubusercontent.com/105696051/186816754-f1bd795d-6a00-470c-a09c-86dd2b3d637a.png)
+
+Z = R + jXL
+
+(a)
+
+Z = 100 ohm + j50 ohm
+
+Z = √(R)^2 + (XL)^2 < tan^-1 (XL/R)
+Z = √(100)^2 + (50)^2 < tan^-1 (50/100)
+Z = 112 < 26.6° ohm
+
+(b)
+
+Z = 1.5 kohm + j1 kohm
+
+Z = √(R)^2 + (XL)^2 < tan^-1 (XL/R)
+Z = √(1.5)^2 + (1)^2 < tan^-1 (1/1.5)
+Z = 1.8 < 33.7° kohm
+
+6. En la figura 16-56, determine la impedancia para cada una de las siguientes frecuencias:
+(a) 100 Hz (b) 500 Hz (c) 1 kHz (d) 2 kHz
+
+![image](https://user-images.githubusercontent.com/105696051/186816886-ef16de4c-e05b-482f-9c78-3abf56875a1e.png)
+
+XL = 2pifL
+
+(a)
+
+f = 100 Hz
+XL = 2pi(100)(0.02)
+XL = 12.6 ohm
+
+Z = √(R)^2 + (XL)^2 < tan^-1 (XL/R)
+Z = √(12)^2 + (12.57)^2 < tan^-1 (12.57/12)
+Z = 17.4 < 46.3° ohm
+
+(b)
+
+f = 500 Hz
+XL = 2pi(500)(0.02)
+XL = 62.8 ohm
+
+Z = √(R)^2 + (XL)^2 < tan^-1 (XL/R)
+Z = √(12)^2 + (62.8)^2 < tan^-1 (62.8/12)
+Z = 64 < 79.2° ohm
+
+(c)
+
+f = 1000 Hz
+XL = 2pi(1000)(0.02)
+XL = 125.7 ohm
+
+Z = √(R)^2 + (XL)^2 < tan^-1 (XL/R)
+Z = √(12)^2 + (125.7)^2 < tan^-1 (125.7/12)
+Z = 126.3 < 84.6° ohm
+
+(d)
+
+f = 2000 Hz
+XL = 2pi(2000)(0.02)
+XL = 251.3 ohm
+
+Z = √(R)^2 + (XL)^2 < tan^-1 (XL/R)
+Z = √(12)^2 + (251.3)^2 < tan^-1 (251.3/12)
+Z = 252 < 87.3° ohm
+
+8. Reduzca el circuito de la figura 16-57 a una sola resistencia e inductancia en serie.
+
+![image](https://user-images.githubusercontent.com/105696051/186817015-ef645cd3-dcd0-4cd7-bb41-6f030ac74a44.png)
+
+1/Leq = 1/5 + 1/8.2
+Leq = 3.1 mH
+
+1/Req = 1/1000 + 1/910
+Req = 476.4 ohm
+RT = 476.64 +330
+RT = 806 ohm
+
+1000 uH = 1mH
+
+LT = 3.1 + 1
+LT = 4.1 mH
+
+10. Con el mismo voltaje aplicado en el problema 8, determine el voltaje a través de L3 para el circuito de la figura 16-57.
+
+![image](https://user-images.githubusercontent.com/105696051/186817601-4862c85f-e2dc-4db8-bc3f-767faa9c87c4.png)
+
+La magnitud de la reactancia inductiva es:
+
+![image](https://user-images.githubusercontent.com/105696051/186817671-67066ad7-3653-42eb-af64-a0dd08ee8a0d.png)
+
+La impedancia de la rama en forma rectangular es:
+
+![image](https://user-images.githubusercontent.com/105696051/186817780-68b9d769-3b96-4d83-a9ea-a6574c3cd8c8.png)
+
+La impedancia en forma polar:
+
+![image](https://user-images.githubusercontent.com/105696051/186817829-dc0c19f2-ede2-4d39-8a60-f9b30d9b1ebb.png)
+
+Calcular cada corriente de rama:
+
+![image](https://user-images.githubusercontent.com/105696051/186817908-ed76c694-4416-4330-8393-a42348caca59.png)
+
+Usar la ley de Ohm para obtener el voltaje entre las terminales:
+
+![image](https://user-images.githubusercontent.com/105696051/186817983-b6543381-73e1-4e0d-8336-24e4aa54f141.png)
+
+12. Calcule la corriente total en cada circuito de la figura 16-55 y exprésela en forma polar.
+
+![image](https://user-images.githubusercontent.com/105696051/186818109-95bee7b7-531f-45bb-909b-25af0fb8dcad.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186818191-e798fde9-6ccf-4275-af1c-bcfa509d864b.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186818255-855320f4-f992-446a-b286-78a06c3f9dc3.png)
+
+14. Si se duplica la inductancia que aparece en la figura 16-58, ¿en cuántos grados aumenta o disminuye θ?
+
+![image](https://user-images.githubusercontent.com/105696051/186818343-c32e7355-fbe6-45b4-a893-8245b31aa538.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186818430-9dfc5b4a-60d7-4e8a-abde-3bc744ca20cd.png)
+
+16. Para el circuito de la figura 16-59, encuentre VR y VL para cada una de las siguientes frecuencias:
+(a) 60 Hz
+
+(b) 200 Hz
+
+(c) 500 Hz
+
+(d) 1 kHz
+
+![image](https://user-images.githubusercontent.com/105696051/186818568-b9f9bbcd-8b57-40c8-b91d-12ccde738bfe.png)
+
+18. Para el circuito de retraso de la figura 16-61, determine el retraso de fase del voltaje de salida con respecto a la entrada a las siguientes frecuencias:
+(a) 1 Hz
+
+(b) 100 Hz
+
+(c) 1 kHz
+
+(d) 10 kHz
+
+![image](https://user-images.githubusercontent.com/105696051/186818697-3b8281ab-5266-4043-9b39-38c1e5f64399.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186818735-1b92927e-2751-413c-9dea-2f71bed66fd4.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186818805-2eff131a-ba98-4187-9bbf-d223ec0c472b.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186818849-0a0ac96d-1ce5-4b6b-a41c-7181842b3489.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186818905-5164cb17-5055-4398-abef-2b427c576d12.png)
+
+20. ¿Cuál es la impedancia expresada en forma polar para el circuito de la figura 16-63?
+
+![image](https://user-images.githubusercontent.com/105696051/186819051-edbcefc9-c988-4e3b-a20f-8cd6b4d64681.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186819110-d320c8fe-615e-4f2c-8223-0811196986b6.png)
+
+22. ¿A qué frecuencia XL es igual a R en la figura 16-63?
+
+![image](https://user-images.githubusercontent.com/105696051/186819202-2f8d1cb8-d3e9-4e94-8b8a-2b4118059344.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186819265-ee39218e-b59b-434c-9657-07e8599153dd.png)
+
+24. Determine las siguientes cantidades en la figura 16-65:
+
+![image](https://user-images.githubusercontent.com/105696051/186819481-b225ca44-0138-467b-b143-e514b1503dd7.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186819542-8cc5cf56-b98d-4fb7-a9cd-cd8118f6b798.png)
+
+26. Convierta el circuito mostrado en la figura 16-66 en uno equivalente en serie.
+
+![image](https://user-images.githubusercontent.com/105696051/186819839-6f8c665b-e512-4b58-b3cd-7d4ba3adef66.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186819850-905653cd-9f3c-4419-acec-ce75ebb91023.png)
+
+28. Determine los voltajes en forma polar a través de cada uno de los elementos de la figura 16-68. Trace el diagrama fasorial de voltaje.
+
+![image](https://user-images.githubusercontent.com/105696051/186819986-c26a2bee-7e72-4c58-bacd-d8c9d63b96fe.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820057-6279dc71-1caf-4771-ab43-76160a96ef31.png)
+
+30. Determine la corriente en cada rama y la corriente total en la figura 16-68. Expréselas en forma polar. Trace el diagrama fasorial de la corriente.
+
+![image](https://user-images.githubusercontent.com/105696051/186820192-70319675-6414-48b9-a8f9-80dc6d85e3b8.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820256-3f7fc378-7787-4fbe-8e5e-1ca19ddeba04.png)
+
+32. Para el circuito de la figura 16-70, determine lo siguiente:
+
+![image](https://user-images.githubusercontent.com/105696051/186820362-8da41d51-0c78-4408-a3a8-8f0bf55c3dc0.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820426-e3f517a3-3c0c-4219-bf51-0af4bed4ac74.png)
+
+34. Determine el desplazamiento de fase y la atenuación (relación de Vsal a Vent) desde la entrada hasta la salida en el circuito de la figura 16-71.
+
+![image](https://user-images.githubusercontent.com/105696051/186820464-9d7b13be-0ea7-4bca-8abc-705fb817f80b.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820483-853e1a07-9004-4e87-9079-f42ac9dda620.png)
+
+36. Diseñe un circuito conmutador inductivo ideal que suministre un voltaje momentáneo de 2.5 kV con una fuente de 12 V de cd cuando un interruptor es cambiado instantáneamente de una posición a otra. El consumo de corriente de la fuente no debe exceder de 1 A.
+
+![image](https://user-images.githubusercontent.com/105696051/186820580-60d0ee67-5ffc-4557-b74e-b669a2cd7e74.png)
+
+38. Determine la potencia verdadera y la potencia reactiva en la figura 16-58.
+
+![image](https://user-images.githubusercontent.com/105696051/186820619-df624c94-f976-43c6-a45f-c46b6197be15.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820638-d634b6b2-61d9-4645-93a1-ec6b6bafa257.png)
+
+40. Determine P, Q, S y FP para el circuito de la figura 16-69. Trace el triángulo de potencia.
+
+![image](https://user-images.githubusercontent.com/105696051/186820669-7b8789ca-71f1-4355-9a47-3d88b22e4926.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820682-95bbba32-2f9c-468e-99e7-0007e5962eac.png)
+
+42. Trace la curva de respuesta para el circuito de la figura 16-61. Muestre el voltaje de salida contra la frecuencia en incrementos de 1 kHz desde 0 Hz hasta 5 kHz.
+
+![image](https://user-images.githubusercontent.com/105696051/186820737-2903e366-722c-457b-8ee3-619a7fd72734.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820759-0665d016-0b99-4ed2-8a1d-16ddafed9a9b.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820775-9e136649-6891-4304-88c3-e8901f456d74.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820790-ce5cd4c8-ab8f-45ae-bb71-8459c6b0c32a.png)
+
+44. Trace el diagrama fasorial de voltaje para cada circuito de las figuras 16-61 y 16-62 a una frecuencia de 8 kHz.
+
+![image](https://user-images.githubusercontent.com/105696051/186820815-c648253d-bc91-4b86-b82c-c903318c6737.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820837-15501aea-bd42-4049-ba66-0986c54196d9.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820854-bca8b3d4-c9a5-43af-a7cb-33ef6ee7ed2b.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820884-412d2378-cbe1-41e0-bc6d-ad28db34b131.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820902-9cb39857-362c-4c87-bb18-6ea388874255.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820928-877031d0-47c2-4f01-988e-887ba840938e.png)
+
+46. Determine el voltaje de salida en la figura 16-73 para cada uno de los siguientes modos de falla:
+(a) L1 abierto
+
+(b) L2 abierto
+
+(c) R1 abierto
+
+(d) un cortocircuito a través de R2
+
+![image](https://user-images.githubusercontent.com/105696051/186820963-ba1e2781-9bce-4b34-93c2-c9832184d385.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820979-87fc8636-6529-4f78-a735-97c3255fb17c.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186820986-ea5c062d-714b-4d86-9e8b-5e2440879c17.png)
+
+![image](https://user-images.githubusercontent.com/105696051/186821000-fbd2ab1b-b614-4ff5-8b49-2cfdca94e990.png)
+
 ## 4. VIDEO:
 
 
